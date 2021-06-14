@@ -72,7 +72,7 @@ psql -d openstreetmap -f db/functions/functions.sql
 ```
 sudo apt install postgis postgresql-13-postgis-3
 ```
-###Restore file backup
+### Restore file backup
 
 ```
 pg_restore --host "localhost" --port "5432" --username "postgres" --password  --role "maptile" --dbname "openstreetmap" --verbose "/home/cuong/Downloads/202104172028.backup"
